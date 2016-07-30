@@ -6,5 +6,5 @@ Herewith we lists the online sessions (most recent at the top) we have with our 
 
 **July 30, Saturday**
 
-_Status:_ online since 2:10pm<br />
+_Status:_ offline since 7:55pm; was online at 2:10pm<br />
 _IP:_ 139.59.228.79
