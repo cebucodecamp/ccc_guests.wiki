@@ -7,6 +7,14 @@ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB8
 \curl -sSL https://get.rvm.io | bash -s stable
 ```
 
+Once installed, you'll need to refresh your environment vars:
+
+```
+source ~/.rvm/scripts/rvm
+```
+
+You can also do this by reconnecting your SSH connection.
+
 After which, install a ruby binary:
 
 ```
