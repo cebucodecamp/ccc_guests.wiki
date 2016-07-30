@@ -1,7 +1,8 @@
 # Exercises / Examples
 
-## Our repositories
+## Our examples
 
+* JS
 * Ruby: [ccc_demos_ruby](https://github.com/cebucodecamp/ccc_demos_ruby)
 
 ## Polyglot — for many languages
@@ -24,6 +25,9 @@ Piece of code in [Uppy](https://github.com/transloadit/uppy)
 
 ([Source](https://github.com/transloadit/uppy/blob/800b8f5eaafcd77562e88885f72fbba7ca5ef475/src/core/Utils.js#L109
 ))
+
+[Advent of Code, Day 2 refactoring by Arnaud LEMAIRE](https://medium.com/software-craftsman/functional-refactoring-in-javascript-c0fe718f4efb#.txbc9fb70), and [uglified by us](https://gist.github.com/mknecht/736fb679d1305cbd2946a87d9d82beac)
+
 
 ## Python
 
