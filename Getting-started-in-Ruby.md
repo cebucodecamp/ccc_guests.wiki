@@ -34,6 +34,8 @@ You might want to create a new SSH key if you plan on cloning repos via Git.
 
 NOTE: I do not recommend uploading your own private key here, since it might be read by other users in the machine. Then, it won't be private anymore. :(
 
+NOTE2: If you have just created an SSH key to access this server, this is a separate set of keys, that you will only use from within this server. It will be removed together when we destroy the server.
+
 To do that, do the following below. Note, if prompted for where to store file and passphrase, just skip them and hit 'Enter'.
 
 ```
